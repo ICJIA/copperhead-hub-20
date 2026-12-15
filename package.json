@@ -58,7 +58,10 @@
       "sharp",
       "unrs-resolver",
       "vue-demi"
-    ]
+    ],
+    "overrides": {
+      "vite@<7.3.8": "^7.3.8"
+    }
   },
   "packageManager": "pnpm@10.33.4"
 }
